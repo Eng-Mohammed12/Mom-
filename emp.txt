@@ -1,2 +1,7 @@
 hello mohammed
+<<<<<<< HEAD
 hello nabil
+=======
+ali alameri
+>>>>>>> new-feature
+welcom ahmed
